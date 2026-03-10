@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김영웅 - 그래픽 디자이너</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg"></div>
+  <div class="bg-mid"></div>
+
+  <div class="card-wrapper">
+    <div class="card" id="card">
+
+      <!-- 프로필 -->
+      <div class="profile-section">
+
+        <!-- 원형 액자 -->
+        <div class="avatar-frame">
+          <div class="avatar-ring">
+            <div class="avatar-ring-inner">
+              <img class="avatar-img" src="김영웅 증명사진.jpeg" alt="김영웅" />
+            </div>
+          </div>
+          <div class="online-badge"></div>
+        </div>
+
+        <h1 class="name">김영웅</h1>
+        <p class="name-en">KIM YEONG UNG</p>
+
+        <div class="role-badge">
+          <i class="fa-solid fa-pen-nib"></i>
+          Graphic Designer
+        </div>
+
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- 바디 -->
+      <div class="card-body">
+
+        <!-- 한 줄 소개 -->
+        <div class="tagline">
+          압도적인 감각, 확실한 퀄리티<br>공감각 디자인 스튜디오 김영웅입니다
+        </div>
+
+        <!-- 연락처 & SNS -->
+        <div class="contacts">
+          <div class="contact-item" onclick="copyText('heroreo@kimhero.co.kr', this)">
+            <div class="contact-icon icon-email">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-content">
+              <div class="contact-label">Email</div>
+              <div class="contact-value">heroreo@kimhero.co.kr</div>
+            </div>
+            <button class="copy-btn" title="복사">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+
+          <div class="contact-item" onclick="copyText('010-8290-3353', this)">
+            <div class="contact-icon icon-phone">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="contact-content">
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">010-8290-3353</div>
+            </div>
+            <button class="copy-btn" title="복사">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+
+          <a class="contact-item" href="https://kimhero.co.kr" target="_blank" rel="noopener">
+            <div class="contact-icon icon-web">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="contact-content">
+              <div class="contact-label">Website</div>
+              <div class="contact-value">kimhero.co.kr</div>
+            </div>
+            <div class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+
+          <a class="contact-item" href="https://www.instagram.com/kim_hero_14" target="_blank" rel="noopener">
+            <div class="contact-icon icon-insta">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="contact-content">
+              <div class="contact-label">Instagram</div>
+              <div class="contact-value">@kim_hero_14</div>
+            </div>
+            <div class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+
+          <a class="contact-item" href="https://www.youtube.com/@HEROREO_14" target="_blank" rel="noopener">
+            <div class="contact-icon icon-yt">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div class="contact-content">
+              <div class="contact-label">YouTube</div>
+              <div class="contact-value">@HEROREO_14</div>
+            </div>
+            <div class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+        </div>
+
+        <!-- 스킬 -->
+        <div class="skills-section">
+          <p class="section-label">Tools & Skills</p>
+          <div class="skills-grid">
+            <span class="skill-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Photoshop</span>
+            <span class="skill-tag"><i class="fa-solid fa-vector-square"></i> Illustrator</span>
+            <span class="skill-tag"><i class="fa-brands fa-microsoft"></i> PowerPoint</span>
+            <span class="skill-tag"><i class="fa-solid fa-film"></i> Premiere Pro</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 푸터 -->
+      <div class="card-footer">
+        <div class="footer-logo">KIM<b>HERO</b>.CO.KR</div>
+        <div class="available">
+          <div class="dot-live"></div>
+          프리랜서 작업 가능
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
